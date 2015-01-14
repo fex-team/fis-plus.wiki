@@ -10,3 +10,8 @@
     - [打包合并](dev-pack)
     - [配置](dev-config)
 - [测试联调](test)
+    - [本地测试数据](test-data)
+    - [本地URL模拟转发](test-rewrite)
+    - [线上调试](test-online)
+- [Quickling解决方案](quickling)
+- [国际化解决方案](i18n)
