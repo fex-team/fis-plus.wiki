@@ -1,4 +1,4 @@
 - [Home](Home)
 - [开速入门](快速入门)
-- [本地开发](dev/index)
-- [测试联调](test/index)
+- [本地开发](dev/index.md)
+- [测试联调](test/index.md)
