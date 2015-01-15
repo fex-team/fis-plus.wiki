@@ -1,15 +1,13 @@
-
-----
+## CSS组件化
 
 > 在前端开发中，CSS资源占了很大一部分比例，在FIS中，我们将CSS资源分为组件和非组件类。CSS组件会绑定到同名JS组件、模板组件上，进行加载管理，用户不需要关心加载方式；非组件类CSS资源通过link标签、require插件方式进行加载。
 
-### CSS组件化
 
 在 **模块根目录/widget** 目录下的CSS资源，皆为组件。在模板组件中以及JS组件中对应同名的CSS组件会自动与模板组件、JS组件添加依赖关系，进行加载管理，用户不需要显示进行调用加载。
 
 ### 其他CSS
 
-在非widget目录下的CSS资源，皆为非组件化资源。用户可以通过link标签、[require插件](smarty-plugin.html#require)等方式进行调用.
+在非widget目录下的CSS资源，皆为非组件化资源。用户可以通过link标签、[require插件](dev-smarty-plugin#require)等方式进行调用.
 
 ### 页面模板静态资源
 
