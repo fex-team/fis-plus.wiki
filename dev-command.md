@@ -155,8 +155,6 @@ fis的调试服务器依赖于用户本地的 **jre** 和 **php-cgi** 环境
 
 ## fisp install
 
-
-
 ```bash
   Usage: install <command> [options]
 

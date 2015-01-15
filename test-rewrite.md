@@ -1,7 +1,8 @@
 ## Rewrite
+
 FIS的rewrite模块。用于本地浏览时，url的转发，覆盖fis默认的url规则，模拟线上url规则，ajax请求，文件转发等。
 
-## 基础配置
+### 基础配置
 在模块目录下通过配置文件server.conf文件进行配置，配置方式是：
 
 rewrite和redirect开头的会被翻译成一条匹配规则，自上而下的匹配。所有非rewrite和redirect开头的会被当做注释处理。
@@ -16,7 +17,7 @@ template ^\/(.*)\?.*  /home/page/index.tpl
 redirect ^\/index\?.* /home/page/index
 ```
 
-## 配置文件说明
+### 配置文件说明
 
 1. 配置文件每一行为一条规则。
 2. 格式为：匹配类型 (空格) 匹配url正则 (空格) 命中正则后的目的文件路径或者url。
