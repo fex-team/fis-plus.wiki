@@ -1,5 +1,5 @@
 - [Home](Home)
-- [开速入门](快速入门)
+- [快速入门](快速入门)
 - [本地开发](dev)
     - [目录规范](dev-directory-structure)
     - [三种语言能力](dev-lang)

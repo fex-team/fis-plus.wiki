@@ -2,9 +2,9 @@
 
 > fis 通过简单的上传配置，把编译后文件上传到测试机,方便联调。
 
-* [产出目录](./deploy-test.html#产出目录)
-* [上传配置](./deploy-test.html#上传配置)
-* [上传常见问题](./deploy-test.html#上传常见问题)
+* [产出目录](dev-deploy-test#产出目录)
+* [上传配置](dev-deploy-test#上传配置)
+* [上传常见问题](dev-deploy-test#上传常见问题)
 
 ## 发布上线
 

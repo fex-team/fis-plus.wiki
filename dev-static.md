@@ -17,7 +17,9 @@ modJS是一套的前端模块加载解决方案。与传统的模块加载相比
 
 modjs使用define来定义一个模块：
 
-    define (id, factory)
+```javascript
+define (id, factory)
+```
 
 ``在平常开发中，我们只需写factory中的代码即可，无需手动定义模块``。发布工具会自动将模块代码嵌入factory的闭包里。
 
@@ -91,7 +93,7 @@ define('common:widget/menu/menu.js', function(require, exports, module){
 
 ### 其他JS
 
-在非widget目录下的JS资源，皆为非组件化资源。用户可以通过script标签、[require插件](/userdoc/fis/%E6%8F%92%E4%BB%B6%E4%BD%BF%E7%94%A8#require)等方式进行调用.
+在非widget目录下的JS资源，皆为非组件化资源。用户可以通过script标签、[require插件](dev-smarty-plugin#require)等方式进行调用.
 
 #### 页面模板静态资源
 

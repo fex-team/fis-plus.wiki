@@ -52,7 +52,7 @@ Usage: release [options]
     --verbose              enable verbose output
 ```
 
-* ``--domain`` 或 ``-D`` 参数，对静态资源添加domian。[domain配置](./config.html#domain配置)
+* ``--domain`` 或 ``-D`` 参数，对静态资源添加domian。[domain配置](dev-config#domain配置)
 * ``--watch`` 或 ``-w`` 参数，对项目进行增量编译，监听文件变化再触发编译
 * ``--md5 [level]`` 或 ``-m [level]`` 参数，在编译的时候可以对文件自动加md5戳，从此告别在静态资源url后面写?version=xxx的时代
 * ``--lint`` 或 ``-l`` 参数，支持在编译的时候根据项目配置自动代码检查
@@ -84,7 +84,7 @@ Usage: release [options]
         # win
         fisp release -d d:/work/output
         ```
-    * 使用配置文件的 [deploy节点配置](./deploy.html) 进行发布，此配置可将代码上传至远端
+    * 使用配置文件的 [deploy节点配置](dev-deploy) 进行发布，此配置可将代码上传至远端
 
         ```bash
         fisp release -d remote
@@ -122,7 +122,7 @@ Usage: release [options]
 
 fis的调试服务器依赖于用户本地的 **jre** 和 **php-cgi** 环境
 
-* [环境安装请移步这里](./quickstart.html)
+* [环境安装请移步这里](快速入门#安装)
 
 搞定环境后，让我们来启动调试服务器看看：
 
@@ -154,7 +154,8 @@ fis的调试服务器依赖于用户本地的 **jre** 和 **php-cgi** 环境
 更多使用，在命令行执行 fisp server -h 查看
 
 ## fisp install
->lights是FIS提供包管理工具，托管所有FIS资源。fisp install集成lights，并提供脚手架功能。
+
+
 
 ```bash
   Usage: install <command> [options]
@@ -184,5 +185,3 @@ fis的调试服务器依赖于用户本地的 **jre** 和 **php-cgi** 环境
     $ fisp install widget -d ./widget/box
     $ fisp install modjs //just download 'modjs'
 ```
-
-* [查看lights文档](./lights.html)

@@ -4,9 +4,9 @@
 
 在模块中，用户可直接访问浏览的页面称为页面模板，文件在 **模块根目录/page/** 下。FIS提供提供了很多模板插件替换原生html标签，为页面模板开发提供使用。
 
-* 通过[html插件](smarty-plugin.html#html)控制整体页面的输出，以及注册前端组件化框架。
-* 通过[head插件](smarty-plugin.html#head)在模板解析运行时，控制加载同步静态资源使用。
-* 通过[body插件](smarty-plugin.html#body)可在页面底部集中输出JS静态资源。
+* 通过[html插件](dev-smarty-plugin#html)控制整体页面的输出，以及注册前端组件化框架。
+* 通过[head插件](dev-smarty-plugin#head)在模板解析运行时，控制加载同步静态资源使用。
+* 通过[body插件](dev-smarty-plugin#body)可在页面底部集中输出JS静态资源。
 
 从demo中common模块的layout.tpl，可以了解到如何通过后端框架进行开发，组织整个页面:
 
@@ -29,9 +29,9 @@
 {%/html%}
 ```
 
-* 通过[require插件](smarty-plugin.html#require)加载静态资源，便于静态资源管理。
-* 通过[script插件](smarty-plugin.html#script)管理JS片段，集中在页面底部加载。
-* 通过[widget插件](smarty-plugin.html#widget)调用模板组件组织页面，处理对应的静态资源。
+* 通过[require插件](dev-smarty-plugin#require)加载静态资源，便于静态资源管理。
+* 通过[script插件](dev-smarty-plugin#script)管理JS片段，集中在页面底部加载。
+* 通过[widget插件](dev-smarty-plugin#widget)调用模板组件组织页面，处理对应的静态资源。
 
 在demo-home模块中的index.tpl，加载页面模板对应的静态资源，通过模板组件组织页面:
 

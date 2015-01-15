@@ -87,11 +87,11 @@ define('common:widget/menu/menu.js', function(require, exports, module){
     })
     ```
 
-* [了解更多modjs](/userdoc/fis/modjs)
+* [了解更多modjs](https://github.com/fex-team/mod)
 
 ### 其他JS
 
-在非widget目录下的JS资源，皆为非组件化资源。用户可以通过script标签、[require插件](/userdoc/fis/%E6%8F%92%E4%BB%B6%E4%BD%BF%E7%94%A8#require)等方式进行调用.
+在非widget目录下的JS资源，皆为非组件化资源。用户可以通过script标签、[require插件](dev-smarty-plugin#require)等方式进行调用.
 
 #### 页面模板静态资源
 
