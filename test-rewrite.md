@@ -6,7 +6,7 @@ FIS的rewrite模块。用于本地浏览时，url的转发，覆盖fis默认的u
 
 rewrite和redirect开头的会被翻译成一条匹配规则，自上而下的匹配。所有非rewrite和redirect开头的会被当做注释处理。
 
-```php
+```ini
 rewrite ： 匹配规则后转发到一个文件
 template ： 匹配规则后转发到一个模板文件，但url不改变，只针对模板
 redirect ： 匹配规则后重定向到另一个url
@@ -28,23 +28,8 @@ redirect ^\/index\?.* /home/page/index
 5. **template** :  为了完全模拟线上url，可通过template配置对应的url规则对应相应的模板进行访问，访问url不变。
 6. **redirect** ： 匹配规则后重定向到另一个url。
 
-## 注意
-1.   server.conf专门配置转发规则，文件名不能改哦
-2.   项目很大，多模块时，一个模块配置server.conf就可以啦，比如在common模块配置全站的转发规则，否则会覆盖
-3.   所有非rewrite、template和redirect开头的会被当做注释处理。
+注意:
 
-## 高级使用
-
-fis默认的rewrite，redirect转发无法满足你的需求怎么办？别怕，fis允许用户自定义全新的规则噢~ 自定义的规则优先级最高，会在server.conf保存的规则之前匹配url
-
-### addRewriteRule
-使用：rewrite提供 public static function addRewriteRule($reg, callable $callback){}公共静态方法。
-用户可以在自己的处理url的php文件中添加自己的url处理规则。
-
-### 参数
-1. $reg 匹配url的正则，注意正则需要添加定界符。例如：“/^\/photo\/?$/”
-
-2. $callback 匹配到$reg之后，处理匹配的回调函数。这个函数有两个参数($matches, $root)
-   $matches 匹配$reg后的匹配数组
-   $root是根目录。默认是fis本地的调试目录，用户可以通过rewrite的公共方法设置。
-   public static function setRoot($root){}
+1. server.conf专门配置转发规则，文件名不能改哦
+2. 项目很大，多模块时，一个模块配置server.conf就可以啦，比如在common模块配置全站的转发规则，否则会覆盖
+3. 所有非rewrite、template和redirect开头的会被当做注释处理。
