@@ -17,7 +17,7 @@ fis.config.set('settings.optimizer.smarty-xss', {
         'event' : 'f_escape_event', //配置event_escape指定event转义插件的名称
         'no_escape' : 'escape:none' //不需要添加转义的变量标志
     },
-    leftDelimiter' : '{%', //smarty左定界符
+    'leftDelimiter' : '{%', //smarty左定界符
     'rightDelimiter' : '%}', //smarty右定界符
     'xssSafeVars' :[          //配置白名单
         'fis_safe'      //支持正则
