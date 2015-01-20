@@ -9,6 +9,7 @@
     - [编译优化工具](dev-optimizer)
     - [打包合并](dev-pack)
     - [配置](dev-config)
+    - [上传测试机](dev-deploy-test)
     - [上线部署](dev-deploy)
 - [测试联调](test)
     - [本地测试数据](test-data)
