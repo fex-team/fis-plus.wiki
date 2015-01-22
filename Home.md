@@ -1,7 +1,7 @@
 # FIS-PLUS解决方案
 
-Welcome to the fis-plus wiki :smile: !
+Welcome to the fis-plus wiki!
 
-<div class="bs-callout bs-callout-warning">
-  
+<div class="<#status-warning#>">
+
 </div>
