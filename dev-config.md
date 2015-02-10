@@ -1,4 +1,5 @@
-## 模块配置
+## 配置
+### 模块配置
 
 每个模块都有对应的模块名，同时需要在配置文件中申明，配置如下。
 
@@ -21,7 +22,7 @@ fis.config.set('project.md5Length', 8);
 
 ```
 
-## Smarty配置
+### Smarty配置
 
 在fis-config.js配置文件中，可在setting节点下配置smarty节点，修改定界符。
 
@@ -42,7 +43,7 @@ right_delimiter='}>'
 
 _假设有多个模块，只需要在common模块根目录下放置`smarty.conf`_
 
-## domain配置
+### domain配置
 
 设置静态资源域名，domain的值如果不是特殊需要，请不要以"/"结尾。
 
