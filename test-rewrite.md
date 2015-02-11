@@ -1,4 +1,4 @@
-## Rewrite
+## 本地URL模拟转发
 
 FIS的rewrite模块。用于本地浏览时，url的转发，覆盖fis默认的url规则，模拟线上url规则，ajax请求，文件转发等。
 
