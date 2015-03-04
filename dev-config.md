@@ -37,9 +37,11 @@ fis.config.set('settings.smarty', {
 在模块根目录下放置`smarty.conf`将其内容设置为：
 
 ```
-left_delimiter='<{'
-right_delimiter='}>'
+left_delimiter="<{"
+right_delimiter="}>"
 ```
+
+> smarty.conf 文件为一个 `ini` 文件，需要保证 php `parse_ini_file`能够解析它
 
 _假设有多个模块，只需要在common模块根目录下放置`smarty.conf`_
 
