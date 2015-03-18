@@ -8,7 +8,8 @@ FIS-PLUS 是基于 FIS，应用于后端是 PHP，模板是 Smarty 的场景。�
 
 ---
 fis-plus@0.8.2
-- fisp install 调整为 fisp init
-- fisp install 被调整用作组件支持，可以方便安装组件
-- 支持 node v0.12.0
+- `fisp install` 调整为 `fisp init`
+- `fisp install` 被调整用作组件支持，可以方便安装组件
+- 支持 `node v0.12.0`
+
 ---
