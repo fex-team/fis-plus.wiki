@@ -22,37 +22,37 @@ FIS规范定义了两类模块： **common模块**与 **业务模块**。
 
 站点整体目录结构示意：
 
-```
+```bash
 |---site
-|     |---common //通用子系统
-|     |      |---config //smarty配置文件
-|     |      |---page //模板页面文件目录，也包含用于继承的模板页面
+|     |---common #通用子系统
+|     |      |---config #smarty配置文件
+|     |      |---page #模板页面文件目录，也包含用于继承的模板页面
 |     |            └── layout.tpl
-|     |      |---widget //组件的资源目录，包括模板组件,JS组件,CSS组件等
-|     |      |     └── menu   //widget模板组件
+|     |      |---widget #组件的资源目录，包括模板组件,JS组件,CSS组件等
+|     |      |     └── menu   #widget模板组件
 |     |      |     |    └── menu.tpl
 |     |      |     |    └── menu.js
 |     |      |     |    └── menu.css
-|     |      |     └── ui   //UI组件
-|     |      |          └── dialog  //JS组件
+|     |      |     └── ui   #UI组件
+|     |      |          └── dialog  #JS组件
 |     |      |          |    └──dialog.js
 |     |      |          |    └──dialog.css
-|     |      |          └── reset //CSS组件
+|     |      |          └── reset #CSS组件
 |     |      |               └── reset.css
-|     |      |---static //非组件静态资源目录，包括模板页面引用的静态资源和其他静态资源
-|     |      |---plugin //模板插件目录(可选，对于特殊需要的产品线，可以独立维护)
-|     |      |---fis-conf.js //fis配置文件
-|     |---module1 //module1子系统
+|     |      |---static #非组件静态资源目录，包括模板页面引用的静态资源和其他静态资源
+|     |      |---plugin #模板插件目录(可选，对于特殊需要的产品线，可以独立维护)
+|     |      |---fis-conf.js #fis配置文件
+|     |---module1 #module1子系统
 |     |      |---test
 |     |      |---config
 |     |      |---page
 |     |            └── index.tpl
 |     |      |---widget
 |     |      |---static
-|     |      |     └── index //index.tpl模板对应的静态资源
+|     |      |     └── index #index.tpl模板对应的静态资源
 |     |      |          └── index.js
 |     |      |          └── index.css
-|     |      |---fis-conf.js //fis配置文件
+|     |      |---fis-conf.js #fis配置文件
 
         ......
 ```
