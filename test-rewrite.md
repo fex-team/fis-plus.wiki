@@ -3,7 +3,7 @@
 FIS 的 rewrite 模块。用于本地浏览时，url的转发，覆盖 fis 默认的 url 规则，模拟线上 url 规则，ajax请求，文件转发等。
 
 ### 基础配置
-在模块目录下通过配置文件server.conf文件进行配置，配置方式是：
+在模块目录下通过配置文件 **server.conf** 文件进行配置，配置方式是：
 
 rewrite和redirect开头的会被翻译成一条匹配规则，自上而下的匹配。所有非rewrite和redirect开头的会被当做注释处理。
 
