@@ -1,6 +1,6 @@
-## 本地URL模拟转发
+## 本地 URL 模拟转发
 
-FIS的rewrite模块。用于本地浏览时，url的转发，覆盖fis默认的url规则，模拟线上url规则，ajax请求，文件转发等。
+FIS 的 rewrite 模块。用于本地浏览时，url的转发，覆盖 fis 默认的 url 规则，模拟线上 url 规则，ajax请求，文件转发等。
 
 ### 基础配置
 在模块目录下通过配置文件server.conf文件进行配置，配置方式是：
@@ -30,7 +30,6 @@ redirect ^\/index\?.* /home/page/index
 6. **redirect** ： 匹配规则后重定向到另一个url。
 
 注意:
-
 1. server.conf专门配置转发规则，文件名不能改哦
 2. 项目很大，多模块时，一个模块配置server.conf就可以啦，比如在common模块配置全站的转发规则，否则会覆盖
 3. 所有非rewrite、template和redirect开头的会被当做注释处理。
