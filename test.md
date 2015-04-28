@@ -57,4 +57,4 @@ page/home.tpl
 - `page/index.tpl` => `http://127.0.0.1:8080/work/page/index`
 - `page/home.tpl` => `http://127.0.0.1:8080/work/page/home`
 
-如果配置了 url 转发，请按照 url 转发配置规则访问这些页面；具体配置参考[本地URL模拟转发](#本地URL模拟转发)
+如果配置了 url 转发，请按照 url 转发配置规则访问这些页面；具体配置参考[本地URL模拟转发](test-rewrite)
