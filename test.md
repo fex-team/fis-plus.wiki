@@ -8,31 +8,31 @@
 
 - 开启服务
 
-  ```
+  ```bash
   fisp server start
   ```
 
 - 关闭服务
 
-  ```
+  ```bash
   fisp server stop
   ```
 
 - 重启服务
 
-  ```
+  ```bash
   fisp server restart
   ```
 
 - 查看服务器信息
 
-  ```
+  ```bash
   fisp server info
   ```
 
 - 打开服务器根目录
 
-  ```
+  ```bash
   fisp server open
   ```
 
@@ -44,7 +44,7 @@
 
 比如我有代码路径
 
-```
+```bash
 fis-conf.js
 page/index.tpl
 page/home.tpl
