@@ -1,5 +1,12 @@
 ## 模板开发
 
+
+> 使用如下方式获取最新 Smarty 插件
+
+> `git clone https://github.com/fex-team/fis-plus-smarty-plugin plugin` 后进入 plugin 目录 删除.git目录
+
+> 或 [点击下载](https://github.com/fex-team/fis-plus-smarty-plugin/archive/master.zip)
+
 ### 页面模板
 
 在模块中，用户可直接访问浏览的页面称为页面模板，文件在 **模块根目录/page/** 下。FIS提供提供了很多模板插件替换原生html标签，为页面模板开发提供使用。
