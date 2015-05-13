@@ -125,3 +125,20 @@ FIS规范定义了两类模块： **common模块**与 **业务模块**。
 * 模板组件：涉及代码最多，有模板代码，JS代码，css代码和HTML代码。 建议，模板组件中的js仅被这个widget使用，保持widget的独立。
 
 下面的文档会详细介绍组件的使用方式。
+
+### 自定义特殊目录规范
+假设有自定义特殊目录规范的需求，比如某些图片需要挪动到自定义的目录下时，需要通过如下方式设置，**切记**。
+
+具体设置属性参考 [roadmap.path](https://github.com/fex-team/fis/wiki/%E9%85%8D%E7%BD%AEAPI#roadmappath)设置
+```js
+fis.config.set('roadmap.path', [
+    { // 规则1
+        reg: '匹配文件正则或者glob',
+        release: '文件想产出的路径'
+    },
+    { // 规则2
+        reg: '匹配文件正则或者glob',
+        release: '文件想产出的路径'
+    }
+].concat(fis.config.get('roadmap.path', [])));
+```
