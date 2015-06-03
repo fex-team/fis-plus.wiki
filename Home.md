@@ -13,3 +13,15 @@ fis-plus@0.8.2
 - 支持 `node v0.12.0`
 
 ---
+
+## feature
+
+- 扩展自 [fis](https://github.com/fex-team/fis)，包含 fis 的所有提供功能以及 fis 的[插件](https://www.npmjs.com/search?q=fis)都可使用
+- Smarty 模板压缩
+- XSS 自动转义
+- 内置 [less 解析插件](https://www.npmjs.com/package/fis-parser-less)，使用 less 无需任何设置
+- 内置 [baiduTemplate 解析插件](https://www.npmjs.com/package/fis-parser-bdtmpl)
+- 指定 [目录规范](https://github.com/fex-team/fis-plus/blob/master/fis-plus.js#L43-L128)，建议遵循此目录规范
+- 内置脚手架，执行 `fisp init -h` 命令可查看详细信息
+- 内置 `.po` 文件解析成 `.json` 的[插件](https://github.com/xiangshouding/fis-parser-po)，方便国际化支持
+- 本地环境模拟套件，使用命令 `fisp server init` 安装
