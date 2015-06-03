@@ -25,3 +25,6 @@ fis-plus@0.8.2
 - 内置脚手架，执行 `fisp init -h` 命令可查看详细信息
 - 内置 `.po` 文件解析成 `.json` 的[插件](https://github.com/xiangshouding/fis-parser-po)，方便国际化支持
 - 本地环境模拟套件，使用命令 `fisp server init` 安装，提供 Smarty 模板的解析，[数据模拟](test-data)，以及 [URL 转发功能](test-rewrite)；
+- [components](https://github.com/fis-components) 支持
+    - [fis-preprocessor-components](https://github.com/fex-team/fis-preprocessor-components)
+    - [fis-command-install](https://github.com/fex-team/fis-command-install)
