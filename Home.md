@@ -28,3 +28,7 @@ fis-plus@0.8.2
 - [components](https://github.com/fis-components) 支持
     - [fis-preprocessor-components](https://github.com/fex-team/fis-preprocessor-components)
     - [fis-command-install](https://github.com/fex-team/fis-command-install)
+
+### ~
+
+[![asciicast](https://asciinema.org/a/20975.png)](https://asciinema.org/a/20975)
