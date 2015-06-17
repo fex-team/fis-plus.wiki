@@ -1,11 +1,14 @@
 ## JS & CSS
+
 ### JS组件化
 
 <div class="<#class-info#>">
 > 在前端开发中，JS资源占了很大一部分比例，在FIS中，我们将JS资源分为组件和非组件类。组件类JS资源可以通过前端组件化框架进行资源加载，同时会进行组件化包装。非组件类JS资源，用户可以通过同步script标签加载方式或通过<code>require</code>插件方式加载。
 </div>
 
-在 **模块根目录/widget/** 下的JS资源皆为组件化资源，可以通过 `require` 和 `require.async` 进行调用，则在编译处理过程中会进行组件化封装。
+在 **模块根目录/widget/** 下的JS资源皆为组件化资源，可以通过 `require` 和 `require.async` 进行调用，则在编译处理过程中会进行**组件化封装**。
+
+> 只有 `widget` 目录下的资源进行了组件化封装，可以在 js 中通过 `require` 和 `require.async` 调用。其他目录下的资源除非进行了组件化的封装，不然是无法用这两个函数进行调用的。
 
 #### mod.js 前端组件化框架
 
@@ -15,42 +18,44 @@ mod.js 是一套的前端模块加载解决方案。与传统的模块加载相�
 
 我们可以到 https://github.com/fex-team/mod 下载最新版本的 mod.js
 
-同时在开发中需要使用 mod.js,则需要通过[模板插件语法html](dev-smarty-plugin#html)进行注册。
+同时在开发中需要使用 mod.js，则需要通过[模板插件语法html](dev-smarty-plugin#html)进行注册。
 
 #### 组件化封装
 
-modjs使用define来定义一个模块：
+modjs使用 `define` 来定义一个模块（*类似 nodeJS 中的 module*）：
 
 ```javascript
+/**
+ * @param {String} id 唯一标识
+ * @param {Function} factory  factory提供了3个参数，require, exports, module ，用于模块的引用和导出。
+ */
+ 
 define (id, factory)
 ```
 
-``在平常开发中，我们只需写factory中的代码即可，无需手动定义模块``。发布工具会自动将模块代码嵌入factory的闭包里。
+- Example
 
-factory提供了3个参数：require, exports, module ，用于模块的引用和导出。
+    ```js
+    define('module/id', function (require, exports, module) {
+        exports.run = function() {
+            //....
+        };
+    });
+    ```
 
-在编译处理过程中会对JS文件进行组件化define包装处理:
+`在平常开发中，我们只需写factory中的代码即可，无需手动定义模块`。发布工具会自动将模块代码嵌入factory的闭包里。
+
+
+在编译处理过程中会对 `widget` JS文件进行组件化 `define` 封装，如；
+
+> 如果不是 `widget` 目录下的资源也想让工具自动封装，请查询文档 [roadmap.path](https://github.com/fex-team/fis/wiki/%E9%85%8D%E7%BD%AEAPI#roadmappath) `isMod` 属性。
 
 * JS源码：
 
-```javascript
-//common/widget/menu/menu.js
-var $ = require('common:widget/jquery/jquery.js');
-
-exports.init = function() {
-    $('.menu-ui ul li a').click(function(event) {
-        var self = this;
-        $('.menu-ui ul li a.active').removeClass('active');
-        $(self).addClass('active');
-        event.preventDefault();
-    });
-};
-```
-* 编译后代码：
-
-```javascript
-define('common:widget/menu/menu.js', function(require, exports, module){
+    ```javascript
+    //common/widget/menu/menu.js
     var $ = require('common:widget/jquery/jquery.js');
+    
     exports.init = function() {
         $('.menu-ui ul li a').click(function(event) {
             var self = this;
@@ -59,9 +64,38 @@ define('common:widget/menu/menu.js', function(require, exports, module){
             event.preventDefault();
         });
     };
-});
-```
+    ```
+    
+* 编译后代码
 
+    ```javascript
+    define('common:widget/menu/menu.js', function(require, exports, module){
+        var $ = require('common:widget/jquery/jquery.js');
+        exports.init = function() {
+            $('.menu-ui ul li a').click(function(event) {
+                var self = this;
+                $('.menu-ui ul li a.active').removeClass('active');
+                $(self).addClass('active');
+                event.preventDefault();
+            });
+        };
+    });
+    ```
+
+* 自动封装的 ID
+
+    自动封装的 ID 是根据源码路径计算的，`id` = `<namespace>:<file.subpath>`
+    
+    ```
+    // namespace = 'common'
+    
+    proj/widget/a.js
+    // id = 'common:widget/a.js'
+    
+    proj/widget/foo/foo.js
+    // id = 'common:widget/foo/foo.js'
+    ```
+    
 #### 组件化调用
 
 * modJS的发布工具会保证你的程序在使用之前，所有依赖的模块都已加载。因此当我们需要一个模块时，只需提供一个模块名即可获取：
@@ -93,7 +127,7 @@ define('common:widget/menu/menu.js', function(require, exports, module){
     })
     ```
 
-* [了解更多modjs](/userdoc/fis/modjs)
+* [了解更多 mod.js](https://github.com/fex-team/mod)
 
 #### 其他JS
 
