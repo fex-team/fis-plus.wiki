@@ -2,19 +2,20 @@
 ### JS组件化
 
 <div class="<#class-info#>">
-> 在前端开发中，JS资源占了很大一部分比例，在FIS中，我们将JS资源分为组件和非组件类。组件类JS资源可以通过前端组件化框架进行资源加载，同时会进行组件化包装。非组件类JS资源，用户可以通过同步script标签加载方式或通过require插件方式加载。
+> 在前端开发中，JS资源占了很大一部分比例，在FIS中，我们将JS资源分为组件和非组件类。组件类JS资源可以通过前端组件化框架进行资源加载，同时会进行组件化包装。非组件类JS资源，用户可以通过同步script标签加载方式或通过<code>require</code>插件方式加载。
 </div>
 
-在 **模块根目录/widget/** 下的JS资源皆为组件化资源，可以通过require和require.async进行调用，则在编译处理过程中会进行组件化封装。
+在 **模块根目录/widget/** 下的JS资源皆为组件化资源，可以通过 `require` 和 `require.async` 进行调用，则在编译处理过程中会进行组件化封装。
 
-#### modjs前端组件化框架
+#### mod.js 前端组件化框架
 
-modJS是一套的前端模块加载解决方案。与传统的模块加载相比，modJS会根据产品实际使用场景，自动选择一种相应的方案，使最终的实现非常轻量简洁。
-作为FIS前端组件化框架，完全遵循AMD规范，用户可以通过lights进行安装
+mod.js 是一套的前端模块加载解决方案。与传统的模块加载相比，ModJS会根据产品实际使用场景，自动选择一种相应的方案，使最终的实现非常轻量简洁。
 
-    lights install modjs
+作为 FIS-PLUS 前端组件化框架，mod.js 和 AMD (require.js) 或者 CMD (seajs) 等都是互斥的，**无法同时在同一个项目中使用**。
 
-同时在开发中需要使用modjs,则需要通过[模板插件语法html](dev-smarty-plugin#html)进行注册。
+我们可以到 https://github.com/fex-team/mod 下载最新版本的 mod.js
+
+同时在开发中需要使用 mod.js,则需要通过[模板插件语法html](dev-smarty-plugin#html)进行注册。
 
 #### 组件化封装
 
